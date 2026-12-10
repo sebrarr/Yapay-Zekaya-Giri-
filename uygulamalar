@@ -1,0 +1,10 @@
+# 💻 Yapay Zeka Uygulamaları ve Kod Örnekleri
+
+Bu klasör, **Yapay Zekaya Giriş** dersi kapsamında geliştirilen Python uygulamalarını, arama algoritmalarını ve laboratuvar çalışmalarını içerir.
+
+## 📂 Uygulama Listesi
+
+* **Uygulama 1:** Python ile Temel Veri Yapıları ve Matris İşlemleri
+* **Uygulama 2:** Kör Arama Algoritmaları (BFS & DFS Uygulaması)
+* **Uygulama 3:** Sezgisel Arama (A* Algoritması ile Yol Bulma)
+* **Uygulama 4:** Temel Makine Öğrenmesi Modeli (Veri Ön İşleme ve Sınıflandırma)
